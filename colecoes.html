@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171316"><meta name="description" content="Explore as coleções editoriais da Velvet Gallery.">
+  <title>Coleções — Velvet Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="colecoes.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html">VELVET<span> / </span>GALLERY</a>
+    <nav class="main-nav" aria-label="Navegação principal"><a href="index.html#manifesto">Manifesto</a><a href="index.html#regras">Compromisso</a></nav>
+    <a class="header-note" href="index.html"><span class="status-dot"></span> VOLTAR AO INÍCIO</a>
+  </header>
+  <main class="archive-main">
+    <div class="archive-intro"><p class="eyebrow">O arquivo Velvet</p><h1>Coleções com<br><em>identidade própria.</em></h1><p>Explore séries organizadas por linguagem visual. Esta primeira edição apresenta os conceitos editoriais; as fotografias serão adicionadas apenas depois da validação de idade, consentimento e direitos.</p></div>
+    <div class="archive-tools">
+      <div class="archive-filters" role="group" aria-label="Filtrar por categoria">
+        <button class="archive-filter is-active" data-filter="all" aria-pressed="true">Todas <span>03</span></button>
+        <button class="archive-filter" data-filter="editorial" aria-pressed="false">Editorial</button>
+        <button class="archive-filter" data-filter="portrait" aria-pressed="false">Retratos</button>
+        <button class="archive-filter" data-filter="art" aria-pressed="false">Arte visual</button>
+      </div>
+      <label class="archive-search"><span>⌕</span><input id="archive-search" type="search" placeholder="Pesquisar no arquivo" aria-label="Pesquisar coleções"></label>
+    </div>
+    <section class="archive-grid" aria-label="Coleções disponíveis">
+      <article class="archive-card" id="forma-luz" data-kind="editorial" data-terms="forma luz textura contraste editorial">
+        <div class="archive-cover cover-form"><span class="cover-edition">VG / STUDY 001</span><div class="form-ring"></div><div class="form-plane"></div><span class="cover-index">I</span></div>
+        <div class="archive-card-info"><div><p class="card-kicker">SÉRIE 01 · EDITORIAL</p><h2>Forma &amp; Luz</h2></div><span class="archive-count">CONCEITO</span></div>
+        <p>Uma investigação de contraste, sombra e textura. Composição limpa, ritmo visual e atenção ao detalhe.</p>
+        <button class="detail-trigger" data-detail="forma-luz">Conhecer a série <span>↗</span></button>
+      </article>
+      <article class="archive-card" id="presenca" data-kind="portrait" data-terms="presença retrato expressão identidade portrait">
+        <div class="archive-cover cover-presence"><span class="cover-edition">VG / STUDY 002</span><div class="presence-halo"></div><div class="presence-form"></div><span class="presence-word">PRESENÇA</span></div>
+        <div class="archive-card-info"><div><p class="card-kicker">SÉRIE 02 · RETRATOS</p><h2>Presença</h2></div><span class="archive-count">CONCEITO</span></div>
+        <p>Retrato como linguagem: identidade, expressão e atitude sem perder a dignidade de quem é fotografado.</p>
+        <button class="detail-trigger" data-detail="presenca">Conhecer a série <span>↗</span></button>
+      </article>
+      <article class="archive-card" id="materia" data-kind="art" data-terms="matéria abstrato arte visual linhas">
+        <div class="archive-cover cover-matter"><span class="cover-edition">VG / STUDY 003</span><div class="matter-loop loop-one"></div><div class="matter-loop loop-two"></div><div class="matter-loop loop-three"></div><span class="matter-stamp">MATÉRIA</span></div>
+        <div class="archive-card-info"><div><p class="card-kicker">SÉRIE 03 · ARTE VISUAL</p><h2>Matéria</h2></div><span class="archive-count">CONCEITO</span></div>
+        <p>Formas orgânicas, superfícies e gestos abstratos. Uma coleção para olhar sem pressa.</p>
+        <button class="detail-trigger" data-detail="materia">Conhecer a série <span>↗</span></button>
+      </article>
+    </section>
+    <p class="archive-empty" id="archive-empty" hidden>Não há resultados para essa pesquisa. Tenta outro termo ou escolhe “Todas”.</p>
+    <aside class="archive-principle"><span class="principle-number">VG / 00</span><div><p class="eyebrow">Nota de curadoria</p><h2>Uma imagem só entra<br>quando merece estar aqui.</h2><p>Não publicamos conteúdo enviado sem revisão. Cada fotografia futura deverá ter origem verificável, consentimento documentado e autorização de utilização.</p></div></aside>
+  </main>
+  <div class="detail-dialog" id="detail-dialog" hidden>
+    <div class="detail-backdrop" data-close></div>
+    <section class="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button class="detail-close" type="button" aria-label="Fechar detalhes" data-close>×</button>
+      <p class="eyebrow" id="detail-kicker">SÉRIE</p><h2 id="detail-title">Coleção</h2><p id="detail-description"></p>
+      <div class="detail-status">ESTADO: CURADORIA FOTOGRÁFICA EM PREPARAÇÃO</div>
+      <p class="detail-footnote">Esta página apresenta a direção artística da coleção, não uma galeria de fotografias já publicada.</p>
+    </section>
+  </div>
+  <footer class="site-footer"><a class="wordmark" href="index.html">VELVET<span> / </span>GALLERY</a><p>Imagem com intenção. Consentimento sem exceções.</p><span>© <span id="year"></span> VELVET GALLERY</span></footer>
+  <script src="colecoes.js"></script>
+</body></html>
