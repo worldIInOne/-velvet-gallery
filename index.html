@@ -3,51 +3,114 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Velvet Gallery — galeria visual exclusiva para adultos.">
-  <meta name="theme-color" content="#120d13">
-  <title>Velvet Gallery | Galeria 18+</title>
-  <style>
-    :root{color-scheme:dark;--bg:#120d13;--panel:#1d151e;--text:#f7edf4;--muted:#b9aab7;--accent:#d49ab8}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-    header{padding:24px clamp(18px,5vw,72px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #392b39}
-    .brand{font-family:Georgia,serif;font-size:clamp(1.5rem,4vw,2.2rem);letter-spacing:.08em}.brand span{color:var(--accent)}
-    .tag{color:var(--muted);font-size:.85rem}
-    main{max-width:1120px;margin:auto;padding:52px 20px 80px}
-    .hero{text-align:center;max-width:760px;margin:0 auto 42px}.eyebrow{color:var(--accent);letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;font-weight:700}
-    h1{font:clamp(2.2rem,6vw,4.4rem)/1.08 Georgia,serif;margin:12px 0 18px}.intro{color:var(--muted);font-size:1.05rem}
-    .notice{background:var(--panel);border:1px solid #493446;border-radius:16px;padding:22px;margin:34px auto;max-width:760px}
-    .notice strong{color:var(--accent)}.notice p{margin:8px 0;color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:32px}
-    .tile{min-height:210px;border:1px solid #392b39;border-radius:14px;background:linear-gradient(145deg,#332332,#1b141d);display:flex;align-items:end;padding:20px}
-    .tile h2{font:1.35rem Georgia,serif;margin:0}.tile p{color:var(--muted);margin:4px 0 0;font-size:.9rem}
-    footer{border-top:1px solid #392b39;padding:25px 20px;text-align:center;color:var(--muted);font-size:.85rem}
-    a{color:var(--accent)}
-    @media(max-width:520px){header{align-items:flex-start;gap:8px;flex-direction:column}main{padding-top:38px}}
-  </style>
+  <meta name="theme-color" content="#171316">
+  <meta name="description" content="Velvet Gallery — arquivo visual curado, reservado a adultos.">
+  <title>Velvet Gallery — A beleza fora do óbvio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header><div class="brand">VELVET <span>GALLERY</span></div><div class="tag">Galeria visual · 18+</div></header>
+  <div class="age-screen" id="age-screen" role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <div class="monogram">V<span>·</span>G</div>
+      <p class="eyebrow">Acesso reservado</p>
+      <h1 id="age-title">Este espaço é<br><em>para adultos.</em></h1>
+      <p class="age-copy">A Velvet Gallery destina-se exclusivamente a pessoas com 18 anos ou mais, ou com a idade legal aplicável na sua região.</p>
+      <button class="button button-light" id="enter-button">Tenho 18 anos ou mais <span>↗</span></button>
+      <button class="text-button" id="leave-button">Sair desta página</button>
+      <small>Esta confirmação é uma declaração de idade, não um sistema independente de verificação etária.</small>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="Velvet Gallery, início">VELVET<span> / </span>GALLERY</a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#colecoes">Coleções</a>
+      <a href="#manifesto">Manifesto</a>
+    </nav>
+    <a class="header-note" href="#regras"><span class="status-dot"></span> 18+ · Conteúdo curado</a>
+  </header>
+
   <main>
     <section class="hero">
-      <div class="eyebrow">Um espaço reservado a adultos</div>
-      <h1>Explore a estética.<br>Descubra a coleção.</h1>
-      <p class="intro">Velvet Gallery é um projeto de galeria visual destinado exclusivamente a maiores de 18 anos.</p>
-    </section>
-    <section class="notice" aria-label="Aviso de conteúdo">
-      <strong>Aviso para adultos — 18+</strong>
-      <p>Este website destina-se apenas a adultos. Ao continuar, declara que tem pelo menos 18 anos (ou a idade legal aplicável na sua região).</p>
-      <p>O conteúdo publicado deverá ser legal, consensual, autorizado e representar exclusivamente adultos. Não serão aceites imagens de menores, conteúdo íntimo não consensual ou material sem os direitos necessários.</p>
-    </section>
-    <section aria-label="Coleções">
-      <div class="eyebrow">Em preparação</div>
-      <div class="grid">
-        <article class="tile"><div><h2>Editorial</h2><p>Seleção visual e fotografia artística.</p></div></article>
-        <article class="tile"><div><h2>Portraits</h2><p>Retratos e composição visual.</p></div></article>
-        <article class="tile"><div><h2>Collections</h2><p>Coleções organizadas por tema.</p></div></article>
+      <div class="hero-topline"><span>ARQUIVO VISUAL INDEPENDENTE</span><span>EDIÇÃO Nº 001 — 2026</span></div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Uma perspectiva diferente</p>
+          <h1>A beleza<br>tem <em>muitas</em><br>formas.</h1>
+          <p class="hero-description">Uma galeria de imagem com olhar editorial. Coleções selecionadas, apresentação cuidada e respeito por quem está diante da câmara.</p>
+          <a class="round-link" href="#colecoes">Explorar coleções <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Composição gráfica abstrata de apresentação" role="img">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-slab"></div><div class="art-disc"></div>
+          <span class="art-index">VG — 001</span><span class="art-caption">FORM<br>AND LIGHT</span>
+          <span class="art-number">01</span>
+        </div>
       </div>
+      <div class="hero-bottom"><span>CURADORIA COM INTENÇÃO</span><span>DESLIZE PARA DESCOBRIR ↓</span></div>
+    </section>
+
+    <section class="collection-section" id="colecoes">
+      <div class="section-heading">
+        <div><p class="eyebrow">O arquivo</p><h2>Coleções em destaque<span>.</span></h2></div>
+        <p class="section-aside">Cada série tem a sua linguagem.<br>Escolha por onde começar.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filter-list" role="group" aria-label="Filtrar coleções">
+          <button class="filter active" data-filter="all" aria-pressed="true">Tudo <sup>03</sup></button>
+          <button class="filter" data-filter="editorial" aria-pressed="false">Editorial</button>
+          <button class="filter" data-filter="portrait" aria-pressed="false">Retratos</button>
+          <button class="filter" data-filter="art" aria-pressed="false">Arte visual</button>
+        </div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="collection-search" type="search" placeholder="Procurar coleção" aria-label="Procurar coleção"></label>
+      </div>
+      <div class="collection-grid" id="collection-grid">
+        <article class="collection-card" data-category="editorial" data-search="forma luz editorial composição">
+          <a class="card-link" href="#regras" aria-label="Ver detalhes da coleção Forma e Luz">
+            <div class="card-art card-art-one"><span class="art-label">STUDY Nº 01</span><div class="shape shape-a"></div><div class="shape shape-b"></div><div class="shape shape-c"></div><span class="art-side">FORM / LIGHT</span></div>
+            <div class="card-meta"><div><p class="card-kicker">01 / EDITORIAL</p><h3>Forma &amp; Luz</h3></div><span class="card-arrow">↗</span></div>
+            <p class="card-description">Contraste, textura e composição.</p>
+          </a>
+        </article>
+        <article class="collection-card" data-category="portrait" data-search="presença retratos expressão">
+          <a class="card-link" href="#regras" aria-label="Ver detalhes da coleção Presença">
+            <div class="card-art card-art-two"><span class="art-label">STUDY Nº 02</span><div class="portrait-halo"></div><div class="portrait-silhouette"></div><span class="portrait-type">PRESENÇA</span></div>
+            <div class="card-meta"><div><p class="card-kicker">02 / RETRATOS</p><h3>Presença</h3></div><span class="card-arrow">↗</span></div>
+            <p class="card-description">Identidade, expressão e atitude.</p>
+          </a>
+        </article>
+        <article class="collection-card" data-category="art" data-search="matéria abstrato arte visual">
+          <a class="card-link" href="#regras" aria-label="Ver detalhes da coleção Matéria">
+            <div class="card-art card-art-three"><span class="art-label">STUDY Nº 03</span><div class="ribbon ribbon-a"></div><div class="ribbon ribbon-b"></div><div class="ribbon ribbon-c"></div><span class="matter-word">MATÉRIA</span></div>
+            <div class="card-meta"><div><p class="card-kicker">03 / ARTE VISUAL</p><h3>Matéria</h3></div><span class="card-arrow">↗</span></div>
+            <p class="card-description">Linhas orgânicas e formas livres.</p>
+          </a>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Não encontrámos coleções com esse termo. Experimenta outra pesquisa.</p>
+      <p class="demo-note">As imagens abstratas acima são elementos gráficos de apresentação. As coleções fotográficas serão adicionadas após curadoria e validação dos direitos de utilização.</p>
+    </section>
+
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-mark">“</div>
+      <div><p class="eyebrow">O nosso manifesto</p><h2>Não é sobre mostrar mais.<br><em>É sobre escolher melhor.</em></h2><p class="manifesto-copy">A Velvet Gallery nasce para apresentar imagem com intenção: direção visual consistente, respeito pelas pessoas fotografadas e uma experiência discreta, clara e bem organizada.</p></div>
+      <div class="manifesto-sign">VELVET GALLERY <span>— EST. 2026</span></div>
+    </section>
+
+    <section class="rules-section" id="regras">
+      <div><p class="eyebrow">Compromisso editorial</p><h2>Consentimento.<br>Direitos. <em>Respeito.</em></h2></div>
+      <div class="rules-copy"><p>Todo o material publicado deverá representar exclusivamente adultos, ser obtido com consentimento válido e ter autorização documentada para publicação. Não aceitamos conteúdo íntimo não consensual, imagens de menores, material obtido sem autorização ou conteúdo que viole direitos de terceiros.</p><p>Antes do lançamento público serão disponibilizados canais de contacto, denúncia e remoção, além dos termos e da política de privacidade.</p></div>
     </section>
   </main>
-  <footer>© <span id="year"></span> Velvet Gallery. Conteúdo exclusivo para adultos.<br>Contacto e pedidos de remoção: adicionar um endereço oficial antes do lançamento.</footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#">VELVET<span> / </span>GALLERY</a>
+    <p>Arquivo visual independente · Acesso exclusivo para adultos (18+)</p>
+    <span>© <span id="year"></span> VELVET GALLERY</span>
+  </footer>
+  <script src="app.js"></script>
 </body>
 </html>
